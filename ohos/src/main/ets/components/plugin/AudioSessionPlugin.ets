@@ -11,7 +11,7 @@ import {
   AudioSessionStrategyInput,
   DeviceDiffResult,
   OhosInterruptionPayload
-} from '@leoan/ohos-audio-session-core';
+} from 'ohos_audio_session_core';
 
 const SESSION_CHANNEL = 'com.ryanheise.audio_session';
 const MANAGER_CHANNEL = 'com.ryanheise.ohos_audio_manager';

@@ -9,7 +9,7 @@ const repoRoot = path.resolve(__dirname, '..');
 
 test('OHPM HAR audit gate passes with zero @ohos/flutter_ohos dependency', () => {
   const pkg = auditOhpmHarPackage(repoRoot, 'ohos_audio_session_core', 'AudioSessionPlugin');
-  assert.equal(pkg.name, '@leoan/ohos-audio-session-core');
+  assert.equal(pkg.name, 'ohos_audio_session_core');
 });
 
 test('ConcurrencyMapper maps Flutter AudioSession strategies to AudioConcurrencyMode', () => {

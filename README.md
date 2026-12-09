@@ -42,5 +42,5 @@ dependency_overrides:
 ### 2. 纯 ArkTS 项目直接引用核心 HAR
 
 ```bash
-ohpm install @leoan/ohos-audio-session-core
+ohpm install ohos_audio_session_core
 ```

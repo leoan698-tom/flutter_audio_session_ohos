@@ -1,9 +1,12 @@
 {
-  "name": "@leoan/ohos-audio-session-core",
+  "name": "ohos_audio_session_core",
   "version": "1.0.0",
   "description": "Pure ArkTS HarmonyOS NEXT AudioSessionManager and AudioRoutingManager core supporting concurrency focus modes (mix/duck/pause), API 11 graceful fallback, interruption callbacks, and becomingNoisy headset unplug detection without Flutter engine dependency.",
   "main": "Index.ets",
-  "author": "leoan698-tom",
+  "author": {
+    "name": "leoan698-tom",
+    "url": "https://github.com/leoan698-tom"
+  },
   "license": "MIT",
   "keywords": [
     "openharmony",

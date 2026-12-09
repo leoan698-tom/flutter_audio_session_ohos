@@ -7,6 +7,6 @@
   "license": "MIT",
   "dependencies": {
     "@ohos/flutter_ohos": "file:./har/flutter.har",
-    "@leoan/ohos-audio-session-core": "file:../packages/ohos_audio_session_core"
+    "ohos_audio_session_core": "file:../packages/ohos_audio_session_core"
   }
 }

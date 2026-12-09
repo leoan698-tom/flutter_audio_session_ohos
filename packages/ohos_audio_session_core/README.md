@@ -1,4 +1,4 @@
-# @leoan/ohos-audio-session-core
+# ohos_audio_session_core
 
 Pure ArkTS HarmonyOS NEXT audio session & routing core library (`AudioSessionManager` + `AudioRoutingManager`). Zero Flutter engine dependency so it can be published cleanly to `ohpm.openharmony.cn`.
 
@@ -11,5 +11,5 @@ Pure ArkTS HarmonyOS NEXT audio session & routing core library (`AudioSessionMan
 ## Installation
 
 ```bash
-ohpm install @leoan/ohos-audio-session-core
+ohpm install ohos_audio_session_core
 ```
