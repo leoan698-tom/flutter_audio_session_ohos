@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 企业级鸿蒙 NEXT 音视频焦点 / 蓝牙耳麦路由 / VoIP 通话定制支持
+    url: https://github.com/leoan698-tom/flutter_audio_session_ohos/issues/new?template=enterprise_customization.yml
+    about: 针对音视频会议、听书播客、车载音频、just_audio 多引擎并发焦点与蓝牙路由切换定制，请提交此表单。

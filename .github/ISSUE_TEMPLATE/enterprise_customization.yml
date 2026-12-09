@@ -1,0 +1,38 @@
+name: 企业定制合作 / 专项适配咨询
+description: 提交鸿蒙 NEXT (HarmonyOS NEXT) 音频焦点、蓝牙 SCO/A2DP 路由、VoIP 并发策略或播放器插件定制需求
+title: "[Enterprise] "
+labels: ["enterprise-support", "customization"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        请填写以下项目背景信息，以便快速评估音频焦点策略与硬件联调方案。
+  - type: textarea
+    id: scenario
+    attributes:
+      label: 业务场景与目标能力
+      description: 例如：just_audio 听书/播客焦点闪避、音视频会议听筒/扬声器/蓝牙 SCO 切换、多 FlutterEngine 共享会话等
+      placeholder: 请描述您的业务场景及当前卡点（可附带报错日志）
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: 目标设备与 OpenHarmony / Flutter 版本
+      placeholder: 例如：HarmonyOS NEXT API 12+ / API 11 兼容 / Flutter 3.27
+    validations:
+      required: true
+  - type: input
+    id: timeline
+    attributes:
+      label: 期望交付周期
+      placeholder: 例如：1-2 周内完成联调上线
+    validations:
+      required: true
+  - type: input
+    id: contact
+    attributes:
+      label: 企业回联方式（工作邮箱 / 钉钉 / 企业微信备注）
+      placeholder: 请填写方便联系的工作邮箱或沟通方式
+    validations:
+      required: true

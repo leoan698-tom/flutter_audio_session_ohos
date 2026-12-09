@@ -1,0 +1,12 @@
+{
+  "name": "audio_session",
+  "version": "0.2.4",
+  "description": "OpenHarmony bridge for Flutter audio_session delegating to @leoan/ohos-audio-session-core.",
+  "main": "Index.ets",
+  "author": "leoan698-tom",
+  "license": "MIT",
+  "dependencies": {
+    "@ohos/flutter_ohos": "file:./har/flutter.har",
+    "@leoan/ohos-audio-session-core": "file:../packages/ohos_audio_session_core"
+  }
+}

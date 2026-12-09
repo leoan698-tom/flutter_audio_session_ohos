@@ -1,0 +1,4 @@
+# Consumer ProGuard / ArkGuard rules for @leoan/ohos-audio-session-core
+-keep
+./src/main/ets/AudioSessionCore.ets
+./src/main/ets/strategy/ConcurrencyMapper.ets
