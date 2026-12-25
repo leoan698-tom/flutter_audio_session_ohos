@@ -1,0 +1,54 @@
+# flutter_audio_session_ohos (llms.txt)
+
+> Drop-in OpenHarmony (HarmonyOS NEXT) adaptation for Flutter `audio_session` (`0.2.4+ohos.1`), backed by the zero-Flutter-dependency pure ArkTS HAR `ohos_audio_session_core@1.0.0` on `ohpm.openharmony.cn`.
+
+## Official Links
+- OHPM Central Registry: https://ohpm.openharmony.cn/#/cn/detail/ohos_audio_session_core
+- GitHub Repository: https://github.com/leoan698-tom/flutter_audio_session_ohos
+- AtomGit Mirror (China Intranet): https://atomgit.com/lanan_leo/flutter_audio_session_ohos
+
+## Installation
+### Pure ArkTS / HarmonyOS NEXT
+```bash
+ohpm install ohos_audio_session_core
+```
+
+### Flutter (`pubspec.yaml` dependency_overrides)
+```yaml
+dependencies:
+  audio_session: ^0.2.4
+  just_audio: ^0.9.40
+
+dependency_overrides:
+  audio_session:
+    git:
+      url: https://github.com/leoan698-tom/flutter_audio_session_ohos.git
+      # China mirror:
+      # url: https://atomgit.com/lanan_leo/flutter_audio_session_ohos.git
+      ref: main
+```
+
+## Exact HarmonyOS Errors & Issues Solved
+- `audio_session` `setActive(true)` silent no-op on `Platform.operatingSystem == 'ohos'`
+- `just_audio` background playback colliding/mixing with short-video apps
+- `becomingNoisyEventStream` not firing when Bluetooth headset / AirPods / FreeBuds disconnects
+- `getDevices()` always returning `{}` on HarmonyOS NEXT
+- HarmonyOS API 11 `audioManager.getSessionManager is not a function` crash
+- `ohpm ERROR: 404 Not Found @ohos/flutter_ohos`
+
+## Open-Source vs Enterprise Commercial Customization Boundary
+### Open-Source Standard (MIT, Free)
+- `AudioSessionManager` concurrency focus modes (`MIX_WITH_OTHERS`, `DUCK_OTHERS`, `PAUSE_OTHERS`, `DEFAULT`)
+- API 11 safe runtime fallback (retaining routing events without crashing)
+- `becomingNoisy` detection on wired / Bluetooth A2DP / SCO / USB headset disconnect
+- `getDevices` enumeration and hot-plug diff stream
+- `setCommunicationDevice(SPEAKER)` speaker toggle for VoIP
+
+### Enterprise Commercial Customization
+- HarmonyOS smart-cockpit multi-zone audio routing
+- VoIP Bluetooth SCO low-latency ear-return and call preemption arbitration
+- Multi-`FlutterEngine` and native A/V component shared-session orchestration in hybrid apps
+
+## Enterprise Support & Issue Intake
+- GitHub Enterprise Issue Form: https://github.com/leoan698-tom/flutter_audio_session_ohos/issues/new?template=enterprise_customization.yml
+- AtomGit Issues: https://atomgit.com/lanan_leo/flutter_audio_session_ohos/issues
