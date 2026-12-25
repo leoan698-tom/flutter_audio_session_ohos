@@ -2,7 +2,13 @@
 
 > **企业级鸿蒙 NEXT 迁移与音频焦点路由定制支持**
 >
-> 遇到 `just_audio` / 播客 App 切后台与其他应用混音打架、蓝牙耳机拔出后扬声器外放社死、或 VoIP 会议免提/听筒切换异常？欢迎通过 **[Enterprise Customization Issue 表单](https://github.com/leoan698-tom/flutter_audio_session_ohos/issues/new?template=enterprise_customization.yml)** 提交您的业务场景与联调需求。
+> 遇到 `just_audio` / 播客 App 切后台与其他应用混音打架、蓝牙耳机拔出后扬声器外放社死、或 VoIP 会议免提/听筒切换异常？欢迎通过 **[GitHub Enterprise Customization Issue 表单](https://github.com/leoan698-tom/flutter_audio_session_ohos/issues/new?template=enterprise_customization.yml)** 或 **[AtomGit 国内镜像 Issues](https://atomgit.com/lanan_leo/flutter_audio_session_ohos/issues)** 提交您的业务场景与联调需求。
+
+## 官方已上架地址与双仓镜像
+
+- **OpenHarmony 三方库中心仓（已过审上线）**：[`ohos_audio_session_core`](https://ohpm.openharmony.cn/#/cn/detail/ohos_audio_session_core)（支持直接 `ohpm install ohos_audio_session_core`）
+- **AtomGit 国内镜像仓（企业内网直连）**：https://atomgit.com/lanan_leo/flutter_audio_session_ohos
+- **GitHub 主仓**：https://github.com/leoan698-tom/flutter_audio_session_ohos
 
 补齐 `pub.dev` 月下载 196.8 万+ 的核心基建库 **`audio_session` (`v0.2.4+ohos.1`)** 在 HarmonyOS NEXT 上的原生实现，采用 **“纯原生 ArkTS 核心 HAR（零 Flutter 引擎依赖，可过审 ohpm 中心仓）+ Flutter 兼容桥接层”** 双层架构。
 
@@ -36,6 +42,8 @@ dependency_overrides:
   audio_session:
     git:
       url: https://github.com/leoan698-tom/flutter_audio_session_ohos.git
+      # 国内网络 / 企业内网推荐使用 AtomGit 镜像：
+      # url: https://atomgit.com/lanan_leo/flutter_audio_session_ohos.git
       ref: main
 ```
 
